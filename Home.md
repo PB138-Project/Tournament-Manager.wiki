@@ -23,3 +23,5 @@ The project also utilizes responsive web design (the bootstrap framework) and co
 * Ľubomír Gocník
 
 > Ľubomír Gocník, učo 433737, FI B-IN PSZD [sem 4, roč 2]
+
+## [FINAL STATEMENTS](https://github.com/PB138-Project/Tournament-Manager/blob/master/Zaverecna%20Sprava.xml)
